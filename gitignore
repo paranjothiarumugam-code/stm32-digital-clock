@@ -1,0 +1,26 @@
+# Arduino / STM32duino build artifacts
+build/
+*.hex
+*.bin
+*.elf
+*.map
+
+# Arduino IDE
+*.ino.cpp
+
+# VS Code / PlatformIO (if used later)
+.vscode/
+.pio/
+
+# EasyEDA local cache/backup clutter (keep exported Gerbers/BOM, ignore autosave junk)
+*.easyeda_backup
+~$*
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor swap files
+*.swp
+*~
